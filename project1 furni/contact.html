@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body{
+      background-image: url('image/contactimg.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+  .contact-container {
+      max-width: 600px;
+      background: #fff;
+      margin: 40px auto 10px;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(6, 1, 1, 0.08);
+    }
+    .contact-title {
+      color: #e67e22;
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .contact-details {
+      margin-bottom: 18px;
+      line-height: 1.7;
+      color: #444;
+    }
+    .contact-form label {
+      display: block;
+      margin: 14px 0 6px;
+      color: #333;
+      font-weight: 500;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+      margin-bottom: 5px;
+      background: #f7f7f7;
+      resize: vertical;
+    }
+    .contact-form textarea {
+      min-height: 90px;
+      max-height: 220px;
+    }
+    .contact-form button {
+      background-color: #e67e22;
+      color: #fff;
+      border: none;
+      padding: 14px 36px;
+      font-size: 18px;
+      border-radius: 25px;
+      margin-top: 14px;
+    }
+    .contact-form button:hover {
+      background-color: #f5b041;
+      color: #333;
+    }
+    @media (max-width: 700px) {
+      .contact-container {
+        margin: 18px 6px;
+        padding: 17px;
+      }
+    }
+    footer {
+  background: linear-gradient(135deg, #343a40 0%, #212529 100%) !important;
+}
+
+footer p {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  height: 60px;
+  color: #fff;
+}
+  </style>
+</head>
+<body>
+  <div class="contact-container">
+    <div class="contact-title">Contact Us</div>
+    <div class="contact-details">
+      <div><b>FurniHome Store</b></div>
+      <div>123 Maple Avenue, Bengaluru, Karnataka 560001</div>
+      <div>Email: info@furnihome.com</div>
+      <div>Phone: +91 98765 43210</div>
+      <div>Hours: Mon-Sat, 10AM - 8PM</div>
+    </div>
+    <form class="contact-form">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" name="subject">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" required></textarea>
+
+      <button type="submit">Sumbit </button>
+    </form>
+  </div>
+  <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p>&copy; 2025 FurniHome. All rights reserved.</p>
+           
+        </div>
+    </footer>
+</body>
+</html>
